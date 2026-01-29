@@ -1,0 +1,310 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1CEF7E62-0DFD-4A47-94EF-C7A49927B70B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Fitness_TRACKER</RootNamespace>
+    <AssemblyName>Fitness_TRACKER</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin_Home.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin_Home.Designer.cs">
+      <DependentUpon>Admin_Home.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Apply_ACTIVITY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Apply_ACTIVITY.Designer.cs">
+      <DependentUpon>Apply_ACTIVITY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="clsActivity.cs" />
+    <Compile Include="clsGoals.cs" />
+    <Compile Include="clsUser.cs" />
+    <Compile Include="Cus_Home.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cus_Home.Designer.cs">
+      <DependentUpon>Cus_Home.cs</DependentUpon>
+    </Compile>
+    <Compile Include="dsfitness_tracker.cs">
+      <DependentUpon>dsfitness_tracker.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsfitness_tracker.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsfitness_tracker.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Exercise.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Exercise.Designer.cs">
+      <DependentUpon>Exercise.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Fitness_Home.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Fitness_Home.Designer.cs">
+      <DependentUpon>Fitness_Home.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="report.Designer.cs">
+      <DependentUpon>report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report_Users.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report_Users.Designer.cs">
+      <DependentUpon>Report_Users.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Set_Goals.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Set_Goals.Designer.cs">
+      <DependentUpon>Set_Goals.cs</DependentUpon>
+    </Compile>
+    <Compile Include="update_user.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="update_user.Designer.cs">
+      <DependentUpon>update_user.cs</DependentUpon>
+    </Compile>
+    <Compile Include="userchange_ps.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="userchange_ps.Designer.cs">
+      <DependentUpon>userchange_ps.cs</DependentUpon>
+    </Compile>
+    <Compile Include="user_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="user_Login.Designer.cs">
+      <DependentUpon>user_Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="user_Register.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="user_Register.Designer.cs">
+      <DependentUpon>user_Register.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Admin_Home.resx">
+      <DependentUpon>Admin_Home.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Apply_ACTIVITY.resx">
+      <DependentUpon>Apply_ACTIVITY.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cus_Home.resx">
+      <DependentUpon>Cus_Home.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Exercise.resx">
+      <DependentUpon>Exercise.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Fitness_Home.resx">
+      <DependentUpon>Fitness_Home.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="report.resx">
+      <DependentUpon>report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report_Users.resx">
+      <DependentUpon>Report_Users.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Set_Goals.resx">
+      <DependentUpon>Set_Goals.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="update_user.resx">
+      <DependentUpon>update_user.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="userchange_ps.resx">
+      <DependentUpon>userchange_ps.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="user_Login.resx">
+      <DependentUpon>user_Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="user_Register.resx">
+      <DependentUpon>user_Register.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="dsfitness_tracker.xsc">
+      <DependentUpon>dsfitness_tracker.xsd</DependentUpon>
+    </None>
+    <None Include="dsfitness_tracker.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsfitness_tracker.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="dsfitness_tracker.xss">
+      <DependentUpon>dsfitness_tracker.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Default_pfp.svg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-09-29 113730.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-09-29 114239.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-09-29 124252.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-09-29 125601.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\360_F_827876077_k0EWo3jSiWZPR8fRgsSbZFT9SkrozNuj.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\121700075414jdecvpyg4pxpfpcdnvowus3k2ertedyrlkt172gqeiibmxghf0emju6fcwbnnrpelt5ph2q4pfpstfvcs12wy03dbkn8hhfwfnyn.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\home-gym.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\home-gym1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\strength-training-equipment-arranged-in-professional-gym-background-with-empty-space-for-text-photo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\visiononwilshire_ba01e7640633499d2b0b3d25cf0fb049.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\b8201d089071d941d90cb328b36d10bd.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3bb028b7dcd1bf9d39f08ab3a2102e67.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\_Total Body Ignition Challenge_.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LOVMOR Home Gym Mirror-48x48 Inch Wall Mounted Large Frameless Tempered Glass Mirror-Idea for GymYoga or Bedroom and Living Room _ GM-2448-2-LSQ.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\7 Home Gym Color Palette Ideas %28That Boost Your Energy%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\4e692558f3a3799fe66144f69ae13fcc.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\4e692558f3a3799fe66144f69ae13fcc1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sports Equipments Solid White Background, Sports P, Sports Art, Sports Equipment PNG Transparent Image and Clipart for Free Download.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sports Equipments Solid White Background, Sports P, Sports Art, Sports Equipment PNG Transparent Image and Clipart for Free Download1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Media.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Media1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download5.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sports Equipments Solid White Background, Sports P, Sports Art, Sports Equipment PNG Transparent Image and Clipart for Free Download2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sports background with dumbbells and fitness mat 3d rendering _ Premium Photo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Натюрморт с идеально упорядоченными аксессуарами для фитнеса и спортзала _ Бесплатное фото.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Shape your Body.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download6.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
